@@ -1,0 +1,26 @@
+{
+  "tag_name": "v0.8.14",
+  "html_url": "https://github.com/LingyiChen-AI/huiyi/releases/tag/v0.8.14",
+  "draft": false,
+  "prerelease": false,
+  "body": "## 修复安卓端弹窗输入框无法弹出键盘 🛠️\n\n- 🛠️ **修复 Android 端在「设置 › 语音识别模型」中展开远程 ASR / Soniox 后点击输入框不弹出软键盘的问题（回应 #103）。**\n  - 弹窗初始未含 `EditText` 时，Android `AlertDialog` 会设置 `FLAG_NOT_FOCUSABLE` / `FLAG_ALT_FOCUSABLE_IM`；现已在弹窗显示后及展开表单时清除这两个标记并启用 `AdjustResize`。\n\n## 下载\n\n- **HuiYi-Setup.exe**：Windows 安装包，可以选安装位置，之后会自动更新\n- **HuiYi.App-win-Portable.zip**：Windows 免安装版，解压即用，也会自动更新\n- **HuiYi-mac-arm64.dmg**：Mac 版（Apple 芯片，macOS 14.2+），之后会自动更新\n- **HuiYi-mac-x64.dmg**：Mac 版（Intel 芯片，macOS 14.2+），之后会自动更新\n- **HuiYi-Android-arm64.apk**：安卓手机安装包（Android 8.0+，主流 arm64 机型）\n- **HuiYi-Android-x64.apk**：安卓 x86_64 模拟器 / 设备安装包\n\n---\n\n## 完整改动\n\n<details>\n<summary>查看全部提交</summary>\n\n* chore: 发布 0.8.14 ([efd6495](https://github.com/LingyiChen-AI/huiyi/commit/efd64950f99381e1dbeeac5335916e0c975e3b21))\n* fix: 修复安卓端语音识别模型弹窗展开输入框不弹键盘的问题 ([047cce9](https://github.com/LingyiChen-AI/huiyi/commit/047cce9f498d1ff578ac953f97ddc8790b4e9349))\n\n</details>\n\n完整对比：https://github.com/LingyiChen-AI/huiyi/compare/v0.8.13...v0.8.14\r\n",
+  "mirrors": [
+    "https://hk.gh-proxy.org/",
+    "https://gh-proxy.com/",
+    "https://ghfast.top/"
+  ],
+  "assets": [
+    {
+      "name": "HuiYi-Android-arm64.apk",
+      "browser_download_url": "https://github.com/LingyiChen-AI/huiyi/releases/download/v0.8.14/HuiYi-Android-arm64.apk",
+      "size": 27756834,
+      "sha256": "5086ae9757d9aa25c3d4d3f16d456208845fcd1bf08397686fa193e9f2433bc2"
+    },
+    {
+      "name": "HuiYi-Android-x64.apk",
+      "browser_download_url": "https://github.com/LingyiChen-AI/huiyi/releases/download/v0.8.14/HuiYi-Android-x64.apk",
+      "size": 29317143,
+      "sha256": "13b049e866810ae4366131630b675e89d5f017dd2bedc12d5fe1bbdb2a4902a1"
+    }
+  ]
+}
